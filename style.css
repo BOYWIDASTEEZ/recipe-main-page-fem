@@ -1,0 +1,239 @@
+@import url("https://fonts.googleapis.com/css2?family=Young+Serif:wght@400&family=Outfit:wght@400;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+p {
+  font-size: 16px;
+  margin: 0;
+}
+
+body {
+  background-color: hsl(30, 54%, 90%);
+}
+
+main {
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px;
+}
+
+.recipe-card {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 16px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  width: 100%;
+  padding: 28px;
+}
+
+.img-container {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.img-container img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.recipe-content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.recipe-title {
+  font-family: "Young Serif", serif;
+  font-size: 38px;
+  font-weight: 400;
+  color: hsl(0, 0%, 20%);
+  letter-spacing: 0.3px;
+}
+
+.recipe-description {
+  font-family: "Outfit", sans-serif;
+  color: hsl(0, 0%, 40%);
+  line-height: 1.5;
+  margin-top: 16px;
+}
+
+.prep-time {
+  padding: 1.8rem;
+  background-color: hsl(330, 100%, 98%);
+  border-radius: 8px;
+  margin-top: 1.8rem;
+}
+
+.prep-time h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: hsl(332, 51%, 32%);
+}
+
+.prep-time ul {
+  margin-top: 10px;
+  list-style-type: disc;
+  list-style-position: outside;
+  padding-left: 1.4rem;
+}
+
+.prep-time ul li::marker {
+  color: hsl(332, 51%, 32%);
+}
+
+.prep-time ul li {
+  font-family: "Outfit", sans-serif;
+  color: hsl(0, 0%, 40%);
+  line-height: 2;
+  padding-left: 0.8rem;
+}
+
+.ingredients {
+  padding: 1.8rem 0;
+  border-bottom: 1px solid hsl(0, 0%, 90%);
+}
+
+.ingredients h2 {
+  font-family: "Young Serif", serif;
+  font-size: 23px;
+  font-weight: 400;
+  color: hsl(14, 45%, 36%);
+}
+
+.ingredients ul {
+  margin-top: 10px;
+  list-style-type: disc;
+  list-style-position: outside;
+  padding-left: 1.4rem;
+}
+
+.ingredients ul li::marker {
+  color: hsl(14, 45%, 36%);
+}
+
+.ingredients ul li {
+  font-family: "Outfit", sans-serif;
+  color: hsl(0, 0%, 40%);
+  line-height: 2;
+  padding-left: 0.8rem;
+}
+
+.instructions {
+  padding: 1.8rem 0;
+  border-bottom: 1px solid hsl(0, 0%, 90%);
+}
+
+.instructions h2 {
+  font-family: "Young Serif", serif;
+  font-size: 23px;
+  font-weight: 400;
+  color: hsl(14, 45%, 36%);
+}
+
+.instructions ol {
+  margin-top: 10px;
+  list-style-type: decimal;
+  list-style-position: outside;
+  padding-left: 1.4rem;
+}
+
+.instructions ol li::marker {
+  color: hsl(14, 45%, 36%);
+  font-weight: 600;
+}
+
+.instructions ol li {
+  font-family: "Outfit", sans-serif;
+  color: hsl(0, 0%, 40%);
+  line-height: 2;
+  padding-left: 0.8rem;
+}
+
+.nutrition {
+  padding: 1.8rem 0 0;
+}
+
+.nutrition h2 {
+  font-family: "Young Serif", serif;
+  font-size: 23px;
+  font-weight: 400;
+  color: hsl(14, 45%, 36%);
+}
+
+.nutrition p {
+  font-family: "Outfit", sans-serif;
+  color: hsl(0, 0%, 40%);
+  line-height: 1.5;
+  margin-top: 12px;
+}
+
+.nutrition-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.nutrition-table td {
+  padding: 12px 0;
+  border-bottom: 1px solid hsl(0, 0%, 90%);
+  padding-left: 2rem;
+}
+
+.nutrition-table tr:last-child td {
+  border-bottom: none;
+}
+
+.nutrition-table .label {
+  color: hsl(0, 0%, 40%);
+  font-family: "Outfit", sans-serif;
+}
+
+.nutrition-table .value {
+  color: hsl(14, 45%, 36%);
+  font-weight: 600;
+  font-family: "Outfit", sans-serif;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  color: #000;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media screen and (max-width: 375px) {
+  main {
+    padding: 0;
+  }
+
+  .recipe-card {
+    border-radius: 0;
+    max-width: none;
+    padding: 0;
+  }
+
+  .recipe-content {
+    padding: 16px;
+  }
+  .recipe-title {
+    font-size: 28px;
+    line-height: 0.9;
+  }
+
+  .attribution {
+    font-size: 11px;
+  }
+}
